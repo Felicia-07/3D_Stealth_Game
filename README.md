@@ -88,7 +88,10 @@ A starter codebase (noise system, player controller, guard AI, security camera, 
 * A clean GitHub repository with this `README.md`, short project notes (tools used, what broke, what you learned), and playtest notes from at least 3 testers
 * A 2-minute demo video
 
-##Preferred Track: Gameplay & AI
+
+
+
+Preferred Track: Gameplay & AI
 
 I would like to contribute to the Gameplay & AI track of The Silent Heist.
 

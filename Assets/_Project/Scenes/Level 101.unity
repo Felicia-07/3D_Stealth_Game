@@ -3257,6 +3257,7 @@ GameObject:
   - component: {fileID: 1606285098}
   - component: {fileID: 1606285097}
   - component: {fileID: 1606285100}
+  - component: {fileID: 1606285101}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -3362,9 +3363,35 @@ MonoBehaviour:
   walkStride: 1.5
   sprintStride: 2
   footstepSource: {fileID: 904876653}
-  footstepClips: []
-  wallBumpClip: {fileID: 0}
+  footstepClips:
+  - {fileID: 8300000, guid: 0395724c8df0c1c4db66c97b222db17b, type: 3}
+  wallBumpClip: {fileID: 8300000, guid: 0cc3efa0faf748a429f95cd7a82d6340, type: 3}
   hiddenMuffle: {fileID: 1876479171}
+--- !u!143 &1606285101
+CharacterController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1606285095}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Height: 2
+  m_Radius: 0.5
+  m_SlopeLimit: 45
+  m_StepOffset: 0.3
+  m_SkinWidth: 0.08
+  m_MinMoveDistance: 0.001
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1692914575
 GameObject:
   m_ObjectHideFlags: 0
